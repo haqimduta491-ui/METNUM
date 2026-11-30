@@ -1,0 +1,14 @@
+konstanta
+t
+t^2
+jenis:M. PENUMPANG
+jenis:M. BIS
+jenis:K. KHUSUS
+jenis:K. TEMPELAN
+jenis:TRACKTOR HEAD
+umur:6 - 10 Tahun
+umur:Diatas 10 Tahun
+gol:3500-6000
+gol:6001-9000
+gol:9001-12000
+gol:>12001

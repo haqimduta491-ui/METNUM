@@ -1,0 +1,8 @@
+konstanta
+t
+t^2
+jenis:M. PENUMPANG
+jenis:M. BIS
+jenis:K. KHUSUS
+jenis:K. TEMPELAN
+jenis:TRACKTOR HEAD

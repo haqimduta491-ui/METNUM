@@ -1,0 +1,3 @@
+konstanta
+t
+t^2
